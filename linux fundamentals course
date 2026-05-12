@@ -1,0 +1,841 @@
+Complete Linux Course Program
+
+From Fundamentals to Scripting & Automation
+
+⸻
+
+Linux System Administration & Automation Masterclass
+
+Course Overview
+
+This course is designed to take students from complete beginners to advanced Linux system administration, shell scripting, and automation. Students will learn how Linux works, how to manage systems efficiently, write automation scripts, and perform real-world administrative tasks used in enterprise environments.
+
+By the end of this course, students will be able to:
+
+* Navigate and manage Linux systems confidently
+* Work with files, directories, permissions, and processes
+* Administer users, services, networking, and storage
+* Write powerful Bash scripts
+* Automate repetitive tasks
+* Monitor and troubleshoot Linux systems
+* Understand server security and best practices
+* Build automation projects for real-world environments
+
+⸻
+
+COURSE STRUCTURE
+
+MODULE 1 — Introduction to Linux
+
+Topics Covered
+
+* What is Linux?
+* History of Linux & Open Source
+* Linux distributions (Ubuntu, CentOS, Debian, Rocky Linux, Kali)
+* Linux architecture
+* Kernel, Shell, Terminal, File System
+* GUI vs CLI
+* Installing Linux
+* Virtual Machines setup using VirtualBox or VMware
+
+Practical Lab
+
+* Install Ubuntu Server/Desktop
+* Create a Virtual Machine
+* Access terminal
+* Basic terminal navigation
+
+⸻
+
+MODULE 2 — Linux File System & Navigation
+
+Understanding Linux Directory Structure
+
+Directory	Purpose
+/	Root directory
+/home	User files
+/etc	Configuration files
+/var	Logs and variable data
+/bin	Essential commands
+/usr	User applications
+/tmp	Temporary files
+
+⸻
+
+Essential Navigation Commands
+
+1. Print Working Directory
+
+pwd
+
+Explanation
+
+Displays the current directory you are working in.
+
+Example Output:
+
+/home/student
+
+⸻
+
+2. List Files and Directories
+
+ls
+
+Explanation
+
+Shows files and folders in the current directory.
+
+Common Options
+
+ls -l
+
+Shows detailed file information.
+
+ls -a
+
+Displays hidden files.
+
+ls -lh
+
+Displays file sizes in human-readable format.
+
+⸻
+
+3. Change Directory
+
+cd /home
+
+Explanation
+
+Moves into the /home directory.
+
+cd ..
+
+Moves one directory backward.
+
+cd ~
+
+Moves to the user’s home directory.
+
+⸻
+
+MODULE 3 — File & Directory Management
+
+Creating Files
+
+touch file1.txt
+
+Explanation
+
+Creates an empty file named file1.txt.
+
+⸻
+
+Creating Directories
+
+mkdir projects
+
+Explanation
+
+Creates a directory called projects.
+
+⸻
+
+Copy Files
+
+cp file1.txt backup.txt
+
+Explanation
+
+Copies file1.txt to backup.txt.
+
+⸻
+
+Move or Rename Files
+
+mv file1.txt documents/
+
+Explanation
+
+Moves the file to another directory.
+
+mv old.txt new.txt
+
+Renames a file.
+
+⸻
+
+Remove Files
+
+rm file1.txt
+
+Explanation
+
+Deletes a file permanently.
+
+Remove Directory
+
+rm -r projects
+
+Deletes a directory recursively.
+
+⸻
+
+MODULE 4 — Viewing & Editing Files
+
+View File Content
+
+cat filename.txt
+
+Explanation
+
+Displays the entire content of a file.
+
+⸻
+
+Read Large Files
+
+less logfile.log
+
+Explanation
+
+Allows scrolling through large files.
+
+⸻
+
+Display First Lines
+
+head file.txt
+
+Shows first 10 lines.
+
+⸻
+
+Display Last Lines
+
+tail file.txt
+
+Shows last 10 lines.
+
+Real-Time Monitoring
+
+tail -f /var/log/syslog
+
+Monitors logs live.
+
+⸻
+
+Linux Text Editors
+
+Nano Editor
+
+nano notes.txt
+
+Explanation
+
+Opens file using Nano editor.
+
+Important Shortcuts
+
+Shortcut	Function
+CTRL + O	Save
+CTRL + X	Exit
+CTRL + K	Cut line
+
+⸻
+
+Vim Editor
+
+vim file.txt
+
+Vim Modes
+
+* Insert Mode
+* Command Mode
+* Visual Mode
+
+Basic Vim Commands
+
+Command	Function
+i	Insert mode
+:w	Save
+:q	Quit
+:wq	Save & quit
+
+⸻
+
+MODULE 5 — File Permissions & Ownership
+
+Understanding Permissions
+
+ls -l
+
+Example:
+
+-rwxr-xr--
+
+Meaning
+
+Symbol	Meaning
+r	Read
+w	Write
+x	Execute
+
+⸻
+
+Change Permissions
+
+chmod 755 script.sh
+
+Explanation
+
+Changes file permissions.
+
+Number	Permission
+7	rwx
+5	r-x
+4	r–
+
+⸻
+
+Change Ownership
+
+chown user:user file.txt
+
+Explanation
+
+Changes file owner and group.
+
+⸻
+
+MODULE 6 — Users & Group Management
+
+Create User
+
+sudo adduser john
+
+Explanation
+
+Creates a new user account.
+
+⸻
+
+Delete User
+
+sudo userdel john
+
+⸻
+
+Create Group
+
+sudo groupadd developers
+
+⸻
+
+Add User to Group
+
+sudo usermod -aG developers john
+
+Explanation
+
+Adds user john to group developers.
+
+⸻
+
+MODULE 7 — Package Management
+
+Ubuntu/Debian
+
+Update Repository
+
+sudo apt update
+
+Upgrade Packages
+
+sudo apt upgrade
+
+Install Software
+
+sudo apt install nginx
+
+⸻
+
+RHEL/CentOS/Rocky Linux
+
+sudo yum install nginx
+
+or
+
+sudo dnf install nginx
+
+⸻
+
+MODULE 8 — Process & Service Management
+
+View Running Processes
+
+ps aux
+
+Explanation
+
+Displays active processes.
+
+⸻
+
+Interactive Process Viewer
+
+top
+
+or
+
+htop
+
+⸻
+
+Kill Process
+
+kill PID
+
+Explanation
+
+Terminates a process using its Process ID.
+
+⸻
+
+System Services
+
+Start Service
+
+sudo systemctl start nginx
+
+⸻
+
+Stop Service
+
+sudo systemctl stop nginx
+
+⸻
+
+Enable Service at Boot
+
+sudo systemctl enable nginx
+
+⸻
+
+MODULE 9 — Networking Fundamentals
+
+Check IP Address
+
+ip addr
+
+⸻
+
+Test Connectivity
+
+ping google.com
+
+⸻
+
+Display Open Ports
+
+ss -tulpn
+
+⸻
+
+Download Files
+
+wget URL
+
+⸻
+
+Secure Remote Access
+
+ssh user@server-ip
+
+Explanation
+
+Connects remotely to a Linux server securely.
+
+⸻
+
+MODULE 10 — Disk & Storage Management
+
+Check Disk Usage
+
+df -h
+
+⸻
+
+Check Directory Size
+
+du -sh foldername
+
+⸻
+
+Mount Drives
+
+mount /dev/sdb1 /mnt/data
+
+⸻
+
+MODULE 11 — Log Management & Monitoring
+
+System Logs
+
+journalctl
+
+⸻
+
+View Authentication Logs
+
+cat /var/log/auth.log
+
+⸻
+
+Monitor System Resources
+
+free -m
+uptime
+vmstat
+
+⸻
+
+MODULE 12 — Shell Scripting Fundamentals
+
+Introduction to Bash Scripting
+
+First Script
+
+#!/bin/bash
+echo "Welcome to Linux Automation"
+
+Explanation
+
+Line	Meaning
+#!/bin/bash	Bash interpreter
+echo	Prints output
+
+⸻
+
+Make Script Executable
+
+chmod +x script.sh
+
+⸻
+
+Run Script
+
+./script.sh
+
+⸻
+
+Variables in Bash
+
+name="John"
+echo $name
+
+Explanation
+
+Stores and displays variables.
+
+⸻
+
+User Input
+
+read username
+echo "Welcome $username"
+
+⸻
+
+Conditional Statements
+
+if [ $age -ge 18 ]
+then
+    echo "Adult"
+else
+    echo "Minor"
+fi
+
+⸻
+
+Loops
+
+For Loop
+
+for i in {1..5}
+do
+    echo $i
+done
+
+⸻
+
+While Loop
+
+while true
+do
+    echo "Running"
+done
+
+⸻
+
+Functions
+
+function greet() {
+    echo "Hello Student"
+}
+greet
+
+⸻
+
+MODULE 13 — Advanced Shell Scripting
+
+File Checking Script
+
+if [ -f test.txt ]
+then
+    echo "File exists"
+else
+    echo "File not found"
+fi
+
+⸻
+
+Backup Automation Script
+
+#!/bin/bash
+tar -czf backup.tar.gz /home/user/documents
+
+Explanation
+
+Creates compressed backup archive.
+
+⸻
+
+Log Cleanup Script
+
+find /var/log -type f -mtime +30 -delete
+
+Explanation
+
+Deletes log files older than 30 days.
+
+⸻
+
+MODULE 14 — Task Automation
+
+Cron Jobs
+
+Edit Cron Jobs
+
+crontab -e
+
+⸻
+
+Run Script Every Day at Midnight
+
+0 0 * * * /home/user/backup.sh
+
+Explanation
+
+Field	Meaning
+0	Minute
+0	Hour
+*	Day
+*	Month
+*	Weekday
+
+⸻
+
+MODULE 15 — Linux Security Fundamentals
+
+File Security
+
+* Permissions
+* Ownership
+* Sudo access
+
+⸻
+
+Firewall Management
+
+Ubuntu
+
+sudo ufw enable
+
+⸻
+
+Check Firewall Status
+
+sudo ufw status
+
+⸻
+
+Secure SSH
+
+* Disable root login
+* Use SSH keys
+* Change SSH port
+
+⸻
+
+MODULE 16 — Linux Automation Projects
+
+Beginner Projects
+
+* File organizer script
+* Automatic backup script
+* Disk usage monitor
+* User creation automation
+
+Intermediate Projects
+
+* Log analyzer
+* Web server deployment script
+* Service monitoring script
+
+Advanced Projects
+
+* Automated server hardening
+* Infrastructure deployment
+* Cron-based maintenance system
+
+⸻
+
+MODULE 17 — Introduction to DevOps Tools
+
+Git Basics
+
+git init
+git add .
+git commit -m "Initial commit"
+
+⸻
+
+Introduction to Ansible
+
+Install Ansible
+
+sudo apt install ansible
+
+⸻
+
+Sample Playbook
+
+- hosts: servers
+  tasks:
+    - name: Install nginx
+      apt:
+        name: nginx
+        state: present
+
+⸻
+
+MODULE 18 — Final Capstone Project
+
+Student Project Ideas
+
+Students will build a complete Linux automation solution including:
+
+* User management
+* Backup automation
+* Monitoring system
+* Scheduled tasks
+* Security hardening
+* Service deployment
+
+⸻
+
+BONUS TOPICS
+
+Docker Basics
+
+docker ps
+docker images
+docker run nginx
+
+⸻
+
+Kubernetes Introduction
+
+* Pods
+* Deployments
+* Services
+
+⸻
+
+Recommended Tools
+
+* Ubuntu Server
+* Rocky Linux
+* VirtualBox
+* VMware
+* GitHub
+* VS Code
+* Putty
+* WinSCP
+
+⸻
+
+COURSE DELIVERY FORMAT
+
+Weekly Structure
+
+Week	Topic
+Week 1	Linux Fundamentals
+Week 2	File Management
+Week 3	Permissions & Users
+Week 4	Networking & Services
+Week 5	Bash Scripting
+Week 6	Advanced Automation
+Week 7	Security & Monitoring
+Week 8	Final Project
+
+⸻
+
+CERTIFICATION PREPARATION
+
+This course also prepares students for:
+
+* Linux Essentials
+* CompTIA Linux+
+* RHCSA
+* LFCS
+
+⸻
+
+TEACHING APPROACH
+
+Each lesson should include:
+
+1. Theory Explanation
+2. Command Breakdown
+3. Live Demonstration
+4. Hands-on Lab
+5. Real-world Scenario
+6. Homework/Practice Task
+
+⸻
+
+SAMPLE HOMEWORK
+
+Homework 1
+
+* Create 5 users
+* Create a group
+* Assign permissions
+* Create directories
+* Write a backup script
+
+⸻
+
+COURSE OUTCOME
+
+After completing this course, students will be able to:
+
+* Administer Linux systems professionally
+* Troubleshoot Linux servers
+* Write shell scripts
+* Automate repetitive tasks
+* Manage enterprise Linux environments
+* Start careers in Linux administration and DevOps
